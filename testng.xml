@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Instagram Automation Suite" parallel="tests" thread-count="1">
+    <listeners>
+        <listener class-name="utils.AnnotationTransformer"/>
+    </listeners>
+    <test name="Login Test">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test>
+    <test name="Post Like Test">
+        <classes>
+            <class name="tests.PostLikeTest"/>
+        </classes>
+    </test>
+    <test name="Follow User Test">
+        <classes>
+            <class name="tests.FollowUserTest"/>
+        </classes>
+    </test>
+</suite>
